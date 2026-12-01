@@ -31,3 +31,10 @@
 
 **VCS**<br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### Links
+
+[![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)](https://jmh0930.notion.site/Dev-Wiki-355ee27c3c97804e8d45f2292e31f3f8)
+[![velog](https://img.shields.io/badge/velog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@wkdrnswoals0930)
