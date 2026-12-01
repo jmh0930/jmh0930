@@ -34,6 +34,13 @@
 
 ---
 
+### In Progress
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+---
+
 ### Links
 
 [![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)](https://jmh0930.notion.site/Dev-Wiki-355ee27c3c97804e8d45f2292e31f3f8)
