@@ -1,5 +1,5 @@
-> **Target Role** : Database Engineer / System Engineer / Cloud Engineer<br>
-> **Focus** : SQL / Database / Linux / Network / Cloud
+> **Target Role** : Database Engineer / Cloud Engineer / System Engineer <br>
+> **Focus** : SQL / Database / Cloud / Linux / Network
 
 ---
 
